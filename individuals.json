@@ -6565,5 +6565,17 @@
         "signature": {
             "signedAt": "2026-12-01T09:20:58.856Z"
         }
+    },
+    {
+        "id": "0401427f-20a8-400b-a9ee-5237169b7a06",
+        "verified": false,
+        "workstreams": "all",
+        "info": {
+            "name": "Takeru Mitsumori",
+            "gitHubID": "Mimori256"
+        },
+        "signature": {
+            "signedAt": "2026-12-07T09:05:09.076Z"
+        }
     }
 ]
