@@ -6577,5 +6577,17 @@
         "signature": {
             "signedAt": "2026-12-07T09:05:09.076Z"
         }
+    },
+    {
+        "id": "b6f62276-e010-4adc-99f9-50356b7d48e1",
+        "verified": false,
+        "workstreams": "all",
+        "info": {
+            "name": "Sungmin Park",
+            "gitHubID": "taxor03"
+        },
+        "signature": {
+            "signedAt": "2026-12-10T06:06:14.421Z"
+        }
     }
 ]
