@@ -6589,5 +6589,19 @@
         "signature": {
             "signedAt": "2026-12-10T06:06:14.421Z"
         }
+    },
+    {
+        "id": "8399b949-0566-466f-bd0b-f8ef3fa73f52",
+        "verified": false,
+        "workstreams": [
+            "peripherals"
+        ],
+        "info": {
+            "name": "Maxim Muravev",
+            "gitHubID": "TheMaxMur"
+        },
+        "signature": {
+            "signedAt": "2026-12-11T04:39:02.030Z"
+        }
     }
 ]
