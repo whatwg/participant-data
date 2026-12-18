@@ -6603,5 +6603,17 @@
         "signature": {
             "signedAt": "2026-12-11T04:39:02.030Z"
         }
+    },
+    {
+        "id": "044471c8-e3a3-4ffc-bafe-626724542b67",
+        "verified": false,
+        "workstreams": "all",
+        "info": {
+            "name": "Luca Rodenhäuser",
+            "gitHubID": "Otzie2023"
+        },
+        "signature": {
+            "signedAt": "2026-12-18T21:12:33.667Z"
+        }
     }
 ]
