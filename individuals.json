@@ -6615,5 +6615,17 @@
         "signature": {
             "signedAt": "2026-12-18T21:12:33.667Z"
         }
+    },
+    {
+        "id": "388a970c-3d69-4ffb-975f-21c513fc8d70",
+        "verified": false,
+        "workstreams": "all",
+        "info": {
+            "name": "Chris Couzens",
+            "gitHubID": "ccouzens"
+        },
+        "signature": {
+            "signedAt": "2026-12-23T23:22:42.778Z"
+        }
     }
 ]
